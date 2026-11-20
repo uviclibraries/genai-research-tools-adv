@@ -23,10 +23,10 @@ At the end of this workshop, you will be able to:
 2. Use the local GenAI software and select a folder of documents on your computer to use as training data; then ask questions of the documents.
 3. Use GenAI tools for Sentiment Analysis on free-form survey questions or social media posts.
 5. Upload an Excel spreadsheet, and then request a summary and insights from the data.
-6. Import transcripts onto NotebookLM
-7. Use NotebookLM to identify key ideas/themes from transcripts
-8. Use NotebookLM to synthesize different transcripts
-9. Save insights generated from NotebookLM
+6. Import transcripts onto Gemini Notebook
+7. Use Gemini Notebook to identify key ideas/themes from transcripts
+8. Use Gemini Notebook to synthesize different transcripts
+9. Save insights generated from Gemini Notebook
 
 [NEXT STEP: Pre-Workshop Activities](pre-workshop.html){: .btn .btn-blue }
 

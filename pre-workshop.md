@@ -14,6 +14,33 @@ This workshop consists of a small amount of instruction so that most of the sche
 - [ChatGPT](https://chat.openai.com/){:target="_blank"} (general purpose)
 - [NotebookLM](https://notebooklm.google/){:target="_blank"} (general purpose)
 
+Please install GPT4All on your laptop and download a model onto it by following these instructions before coming to the workshop to allow enough time in the workshop for learning key features of local GenAI tools. 
+## Installing GPT4All on Your Laptop
+
+Let's get started installing and using GPT4All for basic tasks!
+
+1. **Download GPT4All** onto your laptop. Please select the link for your operating system:
+- [Mac Download](https://gpt4all.io/installers/gpt4all-installer-darwin.dmg){:target="_blank"}
+<br>-OR-
+- [Windows Download](https://gpt4all.io/installers/gpt4all-installer-win64.exe){:target="_blank"}
+8. **Install GPT4All** on your laptop:
+- **Mac Install**:
+  - After downloading the installer, double-click on it.
+  - Next, double-click on the _gpt4all-installer-darwin_ file and follow the installation instructions.
+  - If you have any problems with the installation process, please ask your instructor for assistance.
+- **Windows Install**: 
+  - After downloading the installer, double-click on it.
+  - Next, double-click on the _gpt4all-installer-win64_ file and follow the installation instructions.
+  - If you have any problems with the installation process, please ask your instructor for assistance.
+
+## Install a Language Model into GPT4All
+Now we have _GPT4All_ installed on your laptop, we need to install a large language model before you can start asking it questions. There are a dozen or more models to choose from, but for now, we'll install one of the best overall models (as of Summer 2024) which is the _Llama 3 Instruct_ model. 
+<img src="images/1-find-models.png" style="float:right;width:280px;" alt="Find Models button">
+1. Click on the green **Find models** button to the right of the windows.
+2. Take a look at all the models available to download, and then click on the green **Install** button beside the _Llama 3.2 8B Instruct_ model description.
+> _Note: The download is quite large at 4.3GB so it may take a while for it to download. For this model, GPT4All recommends that your computer have at least 8GB of memory for your computer to run the model at a reasonable speed._ If you have any questions about this please ask your instructor.
+4. Once the model has finished downloading, click on the green **Chats** button on the left navigation bar. Next, you can get down to business and start testing the language model's accuracy and speed!
+
 Next, to be ready to jump right into the interactive activities during the workshop, **please watch these short videos beforehand**:
 
 - [Here's Why GPT4All Could Be A Real Game-Changer](https://www.youtube.com/watch?v=XNRcjdfkADI){:target="_blank"} (3 min)<br>

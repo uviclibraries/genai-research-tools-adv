@@ -39,7 +39,7 @@ Now we have _GPT4All_ installed on your laptop, we need to install a large langu
 1. Click on the green **Find models** button to the right of the windows.
 2. Take a look at all the models available to download, and then click on the green **Install** button beside the _Llama 3.2 8B Instruct_ model description.
 > _Note: The download is quite large at 4.3GB so it may take a while for it to download. For this model, GPT4All recommends that your computer have at least 8GB of memory for your computer to run the model at a reasonable speed._ If you have any questions about this please ask your instructor.
-4. Once the model has finished downloading, click on the green **Chats** button on the left navigation bar. Next, you can get down to business and start testing the language model's accuracy and speed!
+4. Once the model has finished downloading, click on the green **Chats** button on the left navigation bar. Next, you can get down to business and start testing the language model's accuracy and speed during the workshop!
 
 Next, to be ready to jump right into the interactive activities during the workshop, **please watch these short videos beforehand**:
 

@@ -9,6 +9,17 @@ customjs: http://code.jquery.com/jquery-1.4.2.min.js
 # GPT4All on Your Laptop & Test It
 <img src="images/1-gpt4all-animation.gif" style="float:right;width:520px;" alt="GPT4All in action!">
 If you have any questions or get stuck as you work through this GPT4All exercise, please ask the instructor for assistance.  Have fun!
+GPT4All is "a free-to-use, locally running, privacy-aware Large Language Model (LLM) chatbot" ([GPT4All](https://gpt4all.io/index.html){:target="_blank"}, 2024). GPT4All combined with a downloadable large language model can:
+- Answer questions about the world
+- Help you as a personal writing assistant
+- Understand documents and give you answers about their content
+
+There are many reasons to use a local GenAI tool like GPT4All as an alternative to ChatGPT and other GenAI tools, including:
+- GPT4All is a completely offline application, so it can be used even if you don't have access to the internet.
+- Being offline also means that all the data you share with it stays on your computer, and GPT4All's creators can't see any of your data or prompts.
+- GPT4All allows you to query local documents in a folder that you specify on your laptop.
+
+> **Note**: GPT4All is not as capable as ChatGPT or other cloud-based GenAI tools, because it is limited by the speed of your computer. On the other hand, it is private, so if privacy is important for a task, then GPT4All might be a good tool choice.
 
 ## Test GPT4All's Accuracy & Speed
 1. Before we can start testing, we need to tell GPT4All that we want to use the _Llama 3 Instruct_ model:

@@ -9,7 +9,7 @@ customjs: http://code.jquery.com/jquery-1.4.2.min.js
 
 <img src="images/1-qualitative-coding.jpeg" style="float:right;width:350px;padding:10px;" alt="Qualitative Coding Visualization">
 
-Google Notebook can be a real time saver when used for qualitative coding. It is an AI tool that can generate various insights relevant to qualitative research, such as summaries, trends in data, and synthesis of different sources. You can upload sources such as text, PDFs, websites, YouTube videos, audio files, .txt files, Google Docs or Google Slides. Please note that Word documents will need to be converted into a .txt file or Google Doc, or pasted as text.
+Google Notebook can be a real time saver when used for qualitative coding. It is an AI tool that can generate various insights relevant to qualitative research, such as summaries, trends in data, and synthesis of different sources. You can upload sources such as text, PDFs, Word Documents, websites, YouTube videos, audio files, .txt files, Google Docs, Google Sheets and Google Slides.
 
 ## Pros of using Google Notebook for thematic analysis:
 Using Google Notebook can save you time, enhancing the efficiency of qualitative data analysis. Here are some key advantages of using this tool: 

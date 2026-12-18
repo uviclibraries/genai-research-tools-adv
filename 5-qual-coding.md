@@ -50,7 +50,7 @@ In this activity, you will use Google Notebook to identify and synthesize key th
 <img src="images/5-NotebookLM10.png" style="width:800px;padding:10px; 1px solid #555;"><br>
 In the text box, enter prompts to find commonalities between the two articles, such as ```Synthesize the two interviews``` or ```Identify common themes from both interviews.``` Prompts can also depend on the insights you are looking for; a more specific example could be ```Identify common approaches to balancing livelihoods and creativity among both artists interviewed.```
 11. To re-name your project from the automatic title generated from the first source, click the title at the top. All chat responses and notes will then be saved under this title when you navigate to the home page. To share results, click the **Share** button on the top right.
-<img src="images/5-NotebookLM11.png" style="width:800px;padding:10px;border: 1px solid #555;"><br>
+<img src="images/5-NotebookLM11.png" style="width:400px;padding:10px;border: 1px solid #555;"><br>
 
   
 [NEXT STEP: Earn a Workshop Badge](informal-credentials.html){: .btn .btn-blue }
